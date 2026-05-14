@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "voice-skills",
+  "description": "Three Claude Code slash-commands that channel marketing-copy voices across three generations: Roy H. Williams (boomer · Wizard of Ads cadence), Alex Hormozi (millennial · value-stacking offer math), and Zaria Parvez (gen z · Duolingo brand voice). Draft in one, audit in another.",
+  "version": "0.1.0",
+  "author": {
+    "name": "applesnort"
+  },
+  "homepage": "https://github.com/applesnort/claude-voice-skills",
+  "repository": "https://github.com/applesnort/claude-voice-skills",
+  "license": "MIT",
+  "keywords": ["marketing", "copywriting", "voice", "brand", "writing", "hormozi", "roy-williams", "zaria-parvez", "duolingo"]
+}

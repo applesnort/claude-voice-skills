@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "applesnort",
+  "owner": {
+    "name": "applesnort"
+  },
+  "description": "applesnort's Claude Code plugins.",
+  "plugins": [
+    {
+      "name": "voice-skills",
+      "source": "./",
+      "description": "Three slash-commands that channel marketing-copy voices across three generations: /roy (boomer), /hormozi (millennial), /zaria (gen z). Draft in one, audit in another.",
+      "version": "0.1.0",
+      "keywords": ["marketing", "copywriting", "voice", "brand"]
+    }
+  ]
+}
